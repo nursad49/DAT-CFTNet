@@ -54,7 +54,7 @@ def makechunks(audio, chunk_size, hopsize):
     return chunks
 
 
-def savechunks(scpfile, destdir, chunk_size=64000, hopsize=8000):
+def savechunks(scpfile, destdir, chunk_size=64000, hopsize=56000):
     Path(destdir).mkdir(parents=True, exist_ok=True)
     audiofiles = readscpfile(scpfile)
     chunk_count = 0
